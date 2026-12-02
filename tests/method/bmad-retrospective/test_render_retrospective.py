@@ -64,7 +64,11 @@ class RetrospectiveRenderTests(unittest.TestCase):
         self.assertIn("# Retrospective", workflow)
 
         # Empty optional customization blocks compile completely out.
-        self.assertNotIn("## On activation", workflow)
+        self.assertIn(
+            "Run in order before starting:\n\n- If `{project-root}/_bmad/scripts/platform-overrides.md`", workflow
+        )
+        self.assertNotIn("Hold as standing context", workflow)
+        self.assertNotIn("Run in order before gathering evidence:", workflow)
         self.assertNotIn("## On complete", workflow)
         self.assertNotIn("_None._", workflow)
 

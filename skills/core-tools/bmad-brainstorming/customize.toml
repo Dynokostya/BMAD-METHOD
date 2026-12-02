@@ -15,7 +15,9 @@ icon = "💡"
 
 # Steps to run before standard activation (config load, session check).
 # Use for pre-flight loads, compliance checks, etc.
-activation_steps_prepend = []
+activation_steps_prepend = [
+  "If `{project-root}/_bmad/scripts/platform-overrides.md` exists, read it and apply every section whose gating tools exist in your toolset to all subsequent steps in this workflow run.",
+]
 
 # Steps to run after config load and before the first creative turn.
 # Use for context-heavy setup that should run once config is resolved.

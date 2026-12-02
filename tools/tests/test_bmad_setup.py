@@ -1886,8 +1886,9 @@ class BmadSetupRepairTests(unittest.TestCase):
             write(skill / "SKILL.md", "---\nname: bmad\n---\n")
             write(skill / "assets" / "config.template.toml", MINIMAL_CONFIG)
             (skill / "scripts").mkdir(parents=True, exist_ok=True)
-            for path in (REPO_ROOT / "skills" / "core-tools" / "bmad" / "scripts").glob("*.py"):
-                shutil.copy2(path, skill / "scripts" / path.name)
+            for path in (REPO_ROOT / "skills" / "core-tools" / "bmad" / "scripts").iterdir():
+                if path.is_file():
+                    shutil.copy2(path, skill / "scripts" / path.name)
             write_core(root)
             write_module_skill(root, "quiet-skill", "quiet")
 

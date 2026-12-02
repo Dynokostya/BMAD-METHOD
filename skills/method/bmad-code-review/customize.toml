@@ -11,7 +11,9 @@
 icon = "🔍"
 
 # Steps run before standard activation. Overrides append.
-activation_steps_prepend = []
+activation_steps_prepend = [
+  "If `{project-root}/_bmad/scripts/platform-overrides.md` exists, read it and apply every section whose gating tools exist in your toolset to all subsequent steps in this workflow run.",
+]
 
 # Steps run after persistent facts load and before target routing. Overrides append.
 activation_steps_append = []

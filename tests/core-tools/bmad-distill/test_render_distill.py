@@ -106,7 +106,7 @@ class DistillRenderTests(unittest.TestCase):
         self.assertIn("_bmad-output/notes", workflow)
         self.assertIn("200 kB", workflow)
         self.assertIn("## On complete", workflow)
-        self.assertNotIn("## Before starting", workflow)
+        self.assertIn("## Before starting\n\n- If `{project-root}/_bmad/scripts/platform-overrides.md`", workflow)
         self.assertNotIn("## Persistent facts", workflow)
         self.assertNotIn("## On activation", workflow)
 

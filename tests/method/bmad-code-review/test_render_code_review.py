@@ -119,9 +119,9 @@ class CodeReviewRenderTests(unittest.TestCase):
             self.assertIn(stage_script, (refs / name).read_text(encoding="utf-8"))
         for level_code in ("`low`:", "`medium`:", "`high`:"):
             self.assertIn(level_code, wf_text)
+        self.assertIn("## Before starting\n\n- If `{project-root}/_bmad/scripts/platform-overrides.md`", wf_text)
         for omitted in (
             "## No-code review",
-            "## Before starting",
             "## Session facts",
             "## On activation",
             "Reviewer target:",
