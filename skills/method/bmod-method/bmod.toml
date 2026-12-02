@@ -14,6 +14,7 @@ skills = [
   "bmad-code-review",
   "bmad-project-context",
   "bmad-qa-generate-e2e-tests",
+  "bmad-real-test",
   "bmad-retrospective",
   "bmad-walkthrough",
 ]

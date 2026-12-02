@@ -1,0 +1,9 @@
+[skill]
+bmod = "bmod-method"
+source = "github:bmad-code-org/BMAD-METHOD/skills/method"
+
+[skill.help]
+phase = "validate"
+when = "Run a change against integration, e2e, API, and contract tiers that can run locally"
+not_when = "Writing new tests (bmad-qa-generate-e2e-tests) or code review"
+writes = "## Real Test Result in the plan; local fix commit"

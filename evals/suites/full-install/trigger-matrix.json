@@ -304,6 +304,10 @@
     "expect": "bmad-qa-generate-e2e-tests"
   },
   {
+    "query": "run the integration and e2e tests against my change",
+    "expect": "bmad-real-test"
+  },
+  {
     "query": "what does this function do?",
     "expect": null
   },

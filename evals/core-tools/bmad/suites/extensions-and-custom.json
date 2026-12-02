@@ -79,6 +79,7 @@
       "skills/method/bmad-code-review",
       "skills/method/bmad-project-context",
       "skills/method/bmad-qa-generate-e2e-tests",
+      "skills/method/bmad-real-test",
       "skills/method/bmad-retrospective",
       "skills/method/bmad-walkthrough",
       "evals/core-tools/bmad/files/mods/slots-sec/bmod-sec",
@@ -169,6 +170,7 @@
       "skills/method/bmad-code-review",
       "skills/method/bmad-project-context",
       "skills/method/bmad-qa-generate-e2e-tests",
+      "skills/method/bmad-real-test",
       "skills/method/bmad-retrospective",
       "skills/method/bmad-walkthrough"
     ]
@@ -323,6 +325,7 @@
       "skills/method/bmad-code-review",
       "skills/method/bmad-project-context",
       "skills/method/bmad-qa-generate-e2e-tests",
+      "skills/method/bmad-real-test",
       "skills/method/bmad-retrospective",
       "skills/method/bmad-walkthrough",
       "skills/toolsmith/bmod-toolsmith",
@@ -431,6 +434,7 @@
       "skills/method/bmad-code-review",
       "skills/method/bmad-project-context",
       "skills/method/bmad-qa-generate-e2e-tests",
+      "skills/method/bmad-real-test",
       "skills/method/bmad-retrospective",
       "skills/method/bmad-walkthrough"
     ]
@@ -519,6 +523,7 @@
       "skills/method/bmad-code-review",
       "skills/method/bmad-project-context",
       "skills/method/bmad-qa-generate-e2e-tests",
+      "skills/method/bmad-real-test",
       "skills/method/bmad-retrospective",
       "skills/method/bmad-walkthrough"
     ]
@@ -603,6 +608,7 @@
       "skills/method/bmad-code-review",
       "skills/method/bmad-project-context",
       "skills/method/bmad-qa-generate-e2e-tests",
+      "skills/method/bmad-real-test",
       "skills/method/bmad-retrospective",
       "skills/method/bmad-walkthrough",
       "evals/core-tools/bmad/files/mods/org-acme/bmod-acme",
@@ -689,6 +695,7 @@
       "skills/method/bmad-code-review",
       "skills/method/bmad-project-context",
       "skills/method/bmad-qa-generate-e2e-tests",
+      "skills/method/bmad-real-test",
       "skills/method/bmad-retrospective",
       "skills/method/bmad-walkthrough",
       "evals/core-tools/bmad/files/mods/org-acme/bmod-acme",
@@ -774,6 +781,7 @@
       "skills/method/bmad-code-review",
       "skills/method/bmad-project-context",
       "skills/method/bmad-qa-generate-e2e-tests",
+      "skills/method/bmad-real-test",
       "skills/method/bmad-retrospective",
       "skills/method/bmad-walkthrough",
       "evals/core-tools/bmad/files/mods/org-acme/bmod-acme",
@@ -860,6 +868,7 @@
       "skills/method/bmad-code-review",
       "skills/method/bmad-project-context",
       "skills/method/bmad-qa-generate-e2e-tests",
+      "skills/method/bmad-real-test",
       "skills/method/bmad-retrospective",
       "skills/method/bmad-walkthrough",
       "evals/core-tools/bmad/files/mods/org-acme/bmod-acme",
@@ -946,6 +955,7 @@
       "skills/method/bmad-code-review",
       "skills/method/bmad-project-context",
       "skills/method/bmad-qa-generate-e2e-tests",
+      "skills/method/bmad-real-test",
       "skills/method/bmad-retrospective",
       "skills/method/bmad-walkthrough",
       "evals/core-tools/bmad/files/mods/org-acme/bmod-acme",
@@ -1032,6 +1042,7 @@
       "skills/method/bmad-code-review",
       "skills/method/bmad-project-context",
       "skills/method/bmad-qa-generate-e2e-tests",
+      "skills/method/bmad-real-test",
       "skills/method/bmad-retrospective",
       "skills/method/bmad-walkthrough",
       "evals/core-tools/bmad/files/mods/org-acme/bmod-acme",

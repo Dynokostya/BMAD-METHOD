@@ -68,6 +68,7 @@ METHOD_SKILLS = [
     "skills/method/bmad-code-review",
     "skills/method/bmad-project-context",
     "skills/method/bmad-qa-generate-e2e-tests",
+    "skills/method/bmad-real-test",
     "skills/method/bmad-retrospective",
     "skills/method/bmad-walkthrough",
 ]
