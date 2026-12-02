@@ -10,7 +10,9 @@
 [workflow]
 
 # Instructions run after config is loaded, before the persistent facts.
-activation_steps_prepend = []
+activation_steps_prepend = [
+  "If `{project-root}/_bmad/scripts/platform-overrides.md` exists, read it and apply every section whose gating tools exist in your toolset to all subsequent steps in this workflow run.",
+]
 
 # Instructions run after activation, before the work begins.
 activation_steps_append = []

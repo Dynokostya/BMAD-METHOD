@@ -193,6 +193,7 @@ SHARED_SCRIPTS = frozenset(
         "frontmatter.py",
         "knowledge.py",
         "list_templates.py",
+        "platform-overrides.md",
         "render_skill.py",
         "resolve_config.py",
         "resolve_customization.py",

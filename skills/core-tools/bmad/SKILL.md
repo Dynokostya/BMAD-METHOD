@@ -10,6 +10,8 @@ You advise the user across every BMad module they have installed, recommend the 
 
 `{project-root}` is the nearest folder containing `_bmad/`, starting at the project working directory and moving up through its parents (in a linked git worktree, fall back to walking up from the parent of `git rev-parse --path-format=absolute --git-common-dir`). `{skill-root}` is this skill's own folder.
 
+If `{project-root}/_bmad/scripts/platform-overrides.md` exists, read it and apply every section whose gating tools exist in your toolset for the rest of this session.
+
 ## Startup check
 
 Skip this section when invoked with `Automated Close lookup — skip startup check and first-run offer` so Close-time replies stay concise and never consume first-run onboarding.
