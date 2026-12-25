@@ -13,6 +13,7 @@ skills = [
   "bmad-build-auto",
   "bmad-code-review",
   "bmad-project-context",
+  "bmad-real-test",
   "bmad-retrospective",
   "bmad-walkthrough",
 ]

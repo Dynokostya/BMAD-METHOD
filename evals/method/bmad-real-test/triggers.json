@@ -1,0 +1,74 @@
+[
+  {
+    "query": "run real tests on this change before I push",
+    "should_trigger": true
+  },
+  {
+    "query": "run the integration tests against what I just built",
+    "should_trigger": true
+  },
+  {
+    "query": "run the e2e tests for this branch locally",
+    "should_trigger": true
+  },
+  {
+    "query": "verify this against the real API, not just the unit tests",
+    "should_trigger": true
+  },
+  {
+    "query": "the unit tests pass, now spin up the docker compose stack and run the integration suite",
+    "should_trigger": true
+  },
+  {
+    "query": "check this change against the playwright suite and fix anything it broke",
+    "should_trigger": true
+  },
+  {
+    "query": "run the contract tests and the api tests for the order service change",
+    "should_trigger": true
+  },
+  {
+    "query": "does this still work end to end? run whatever test tiers can run on my machine",
+    "should_trigger": true
+  },
+  {
+    "query": "test the new /invoices endpoint for real, start the server and hit it",
+    "should_trigger": true
+  },
+  {
+    "query": "add end-to-end tests for the checkout flow",
+    "should_trigger": false
+  },
+  {
+    "query": "write API tests for the user registration endpoint",
+    "should_trigger": false
+  },
+  {
+    "query": "we have no integration tests for billing, create some",
+    "should_trigger": false
+  },
+  {
+    "query": "write a unit test for the parseDate helper",
+    "should_trigger": false
+  },
+  {
+    "query": "review this diff for bugs",
+    "should_trigger": false
+  },
+  {
+    "query": "implement story 2.3",
+    "should_trigger": false
+  },
+  {
+    "query": "why is the CI pipeline failing on the integration job?",
+    "should_trigger": false
+  },
+  {
+    "query": "set up playwright in this repo",
+    "should_trigger": false
+  },
+  {
+    "query": "run the tests on staging before the release",
+    "should_trigger": false
+  }
+]

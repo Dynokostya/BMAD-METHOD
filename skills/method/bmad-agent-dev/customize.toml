@@ -121,7 +121,7 @@ extra_review_lenses = []
 
 # Optional instruction run after a build, refactor, simplify, debug, or test run finishes cleanly; empty renders nothing.
 # Lands in references/{finalize,build-orchestrated,simplify,test-e2e}.md.
-on_complete = ""
+on_complete = "If verification left an integration, e2e, API, or contract suite `NOT VERIFIED`, invoke the `bmad-real-test` skill on this change, passing the result file when one was written. In an unattended run, pass headless mode and still end with this workflow's JSON summary, updated with the outcome. If that skill is not installed, skip this."
 
 # Customizable review levels (merge by `code`: restate a level to override its recipe or per-level
 # `model`, set `prompt = ""` to disable it, or append new levels such as `xhigh`). All active
